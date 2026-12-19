@@ -1,8 +1,12 @@
+# fly.toml app configuration file generated for netflex-apk-guide on 2026-12-19T09:54:11Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
 app = 'netflex-apk-guide'
 primary_region = 'sin'
 
 [build]
-
 [http_service]
   internal_port = 8080
   force_https = true
